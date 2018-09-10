@@ -22,7 +22,9 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 
 1. Etapp (10p)
 
-*     Rakenduse koodirepositooriumi üles seadmine (1p)*     Prototüüp (3p)*     Projektiplaan (6p)
+* Rakenduse koodirepositooriumi üles seadmine (1p)
+* Prototüüp (3p)
+* Projektiplaan (6p)
 
 2. Etapp (30,2p)
 
