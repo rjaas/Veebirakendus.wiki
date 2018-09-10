@@ -30,8 +30,8 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 
     Funktsionaalsus: esileht
 
-    Andmete salvestamine andmebaasi (1,4p)
-    Andmebaasi andmete esitamine (1,4p)
+* Andmete salvestamine andmebaasi (1,4p)
+* Andmebaasi andmete esitamine (1,4p)
     Agregeeritud andmete esitamine (1,4p)
     Javascriptiga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,4p)
     Rakenduse ülesseadmine testkeskkonda (6p)
