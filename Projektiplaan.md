@@ -4,7 +4,7 @@
 * Back-end: Django, Python
 * Database: MySQL
 
-**Meeskonna liikmed**
+## **Meeskonna liikmed**
 
 * Rauno Jaaska - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
 * Jaakob Juurik - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
@@ -12,15 +12,15 @@
 
 Aja mõttes panustab igaüks nii palju kui see projekt nõuab. Teeme koostööd, aitame üksteist ja teeme maksimumi, et projekti edukalt lõppuni viia.
 
-**Töö käik**
+## **Töö käik**
 
 Tööd ja kõik jooksvad probleemid proovime jaotada võrdselt. Me ei pane paika kindlad kuupäevad, millal hakkame kokku saama. Jooksvalt hakkame jaotama tulevad tööd, lahendama seda iseseisvalt kodus, vajadusel suhtleme interneti kaudu ja kui on mõned globaalsemad küsimused, mis ei leia lahendust, siis saame kokku ja teeme koostööd.
 
-**Ajakava (Kokku 160,2p)**
+## **Ajakava (Kokku 160,2p)**
 
 Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid maksimaalses mahus ehk igaüks teenib individuaalsest 53 punkti. Tõenäoliselt töö käigus kõike ei saa realiseerida mis plaanis on, muutub ajakava ja funktsionaalsuse osa, kuid proovime teha endast parimat ja kinni pidada antud kavast.
 
-1. Etapp (10p)
+# 1. Etapp (10p)
 
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
