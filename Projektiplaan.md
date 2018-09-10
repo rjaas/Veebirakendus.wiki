@@ -20,7 +20,7 @@ Tööd ja kõik jooksvad probleemid proovime jaotada võrdselt. Me ei pane paika
 
 Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid maksimaalses mahus ehk igaüks teenib individuaalsest 53 punkti. Tõenäoliselt töö käigus kõike ei saa realiseerida mis plaanis on, muutub ajakava ja funktsionaalsuse osa, kuid proovime teha endast parimat ja kinni pidada antud kavast.
 
-# 1. Etapp (10p)
+### 1. Etapp (10p)
 
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
