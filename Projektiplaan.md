@@ -26,7 +26,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Prototüüp (3p)
 * Projektiplaan (6p)
 
-2. Etapp (30,2p)
+### 2. Etapp (30,2p)
 
     Funktsionaalsus: esileht
 
@@ -43,7 +43,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-3. Etapp (22,8p)
+### 3. Etapp (22,8p)
 
     Funktsionaalsus: raamatute nimekirjad, otsing ja detailne vaade
 
@@ -63,7 +63,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-4. Etapp (28p)
+### 4. Etapp (28p)
 
     Funktsionaalsus: kasutajad ja sisse-/väljalogimine
 
@@ -78,7 +78,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-5. Etapp (20.2p)
+### 5. Etapp (20.2p)
 
     Funktsionaalsus: kasutajate personaalsed raamatunimekirjad
 
@@ -91,7 +91,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-6. Etapp (36p)
+### 6. Etapp (36p)
 
     Funktsionaalsus: kasutajate personaalsed sätted
 
@@ -107,7 +107,7 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-7. Etapp (13p)
+### 7. Etapp (13p)
 
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
