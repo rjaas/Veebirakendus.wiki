@@ -10,7 +10,7 @@
 * Jaakob Juurik - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
 * Kristjan Habakukk - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
 
-Aja mõttes panustab igaüks nii palju kui see projekt nõuab. Teeme koostööd, aitame üksteist ja teeme maksimumi, et projekti edukalt lõppuni viia.
+Aja mõttes panustab igaüks nii palju kui see projekt nõuab. Teeme koostööd, aitame üksteist ja teeme maksimumi, et projekti edukalt lõpuni viia.
 
 ## **Töö käik**
 
