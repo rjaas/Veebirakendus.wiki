@@ -1,14 +1,14 @@
 **Kasutatavad tehnoloogiad**
 
-    Front-end: HTML, CSS, JavaScript
-    Back-end: Django, Python
-    Database: MySQL
+* Front-end: HTML, CSS, JavaScript
+* Back-end: Django, Python
+* Database: MySQL
 
 **Meeskonna liikmed**
 
-    Rauno Jaaska - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
-    Jaakob Juurik - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
-    Kristjan Habakukk - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
+* Rauno Jaaska - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
+* Jaakob Juurik - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
+* Kristjan Habakukk - Front-end/Back-end arendaja, Andmebaasi administraator, Dokumentatsioon
 
 Aja mõttes panustab igaüks nii palju kui see projekt nõuab. Teeme koostööd, aitame üksteist ja teeme maksimumi, et projekti edukalt lõppuni viia.
 
