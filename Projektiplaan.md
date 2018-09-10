@@ -1,4 +1,4 @@
-**Kasutatavad tehnoloogiad**
+## **Kasutatavad tehnoloogiad**
 
 * Front-end: HTML, CSS, JavaScript
 * Back-end: Django, Python
