@@ -1,7 +1,7 @@
 Kui kasutaja satub esimest korda veebirakenduse avalehele, avaneb talle järgnev pilt:
-![]([Imgur](https://i.imgur.com/gj6hTME.png))
+![](https://i.imgur.com/gj6hTME.png)
 Vajutades üleval paremas nurgas asuvale nupule "Log in", avaneb võimalus sisse logida:
-![]([Imgur](https://i.imgur.com/wgydEFG.png))
+![](https://i.imgur.com/wgydEFG.png)
 Vajutades nupule "Sign up", avaneb analoogne võimalus uue konto loomiseks.
 Kui kasutaja on sisse loginud, asenduvad varem kuvatud ülanurga nupud uutega:
 ![]([Imgur](https://i.imgur.com/zdjvr5J.png))
