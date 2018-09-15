@@ -26,13 +26,10 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Prototüüp (3p)
 * Projektiplaan (6p)
 
-### 2. Etapp (30,2p)
+### 2. Etapp (26p)
 
     Funktsionaalsus: esileht
 
-* Andmete salvestamine andmebaasi (1,4p)
-* Andmebaasi andmete esitamine (1,4p)
-* Agregeeritud andmete esitamine (1,4p)
 * Javascriptiga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,4p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * HTML kehtivus (2p)
@@ -43,10 +40,13 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-### 3. Etapp (22,8p)
+### 3. Etapp (26,4p)
 
     Funktsionaalsus: raamatute nimekirjad, otsing ja detailne vaade
 
+* Andmete salvestamine andmebaasi (1,2p)
+* Andmebaasi andmete esitamine (1,2p)
+* Agregeeritud andmete esitamine (1,2p)
 * AJAX viited (bookmarks) (1,2p)
 * AJAX kasutamine (3,6p)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,2p)
