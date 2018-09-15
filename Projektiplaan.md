@@ -63,11 +63,12 @@ Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid m
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-### 4. Etapp (28p)
+### 4. Etapp (31p)
 
     Funktsionaalsus: kasutajad ja sisse-/väljalogimine
 
 * Autentimine (ID-kaart) (6p)
+*Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)(3p)
 * Külastajate statistika kogumine (6p)
 * Andmete surumine (st. data push) (3p)
 * HTML kehtivus (2p)
