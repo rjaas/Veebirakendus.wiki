@@ -9,6 +9,7 @@ Kui kasutaja on sisse loginud, asenduvad varem kuvatud ülanurga nupud uutega:
 Kui kasutaja pole sisse loginud, on järgnevatel lehtedel paremas ülanurgas jätkuvalt sisselogimis- ja registreerumisnupud.
 Valides esilehel kas parimad raamatud või võtmefraasi sisestamise järgselt otsingu, avaneb vaade vastavate raamatute nimekirjaga:
 ![](https://i.imgur.com/5BELAla.png)
+
 Kui kasutaja valib nimekirjast raamatu, kuvatakse see akna paremal poolel lisadetailidega:
 ![](https://i.imgur.com/01PfU16.png)
 Otsingut on võimalik täpsustada, sisestades alumises vasakpoolses nurgas asuvasse täpsema otsingu kasti lisaandmeid.
