@@ -12,6 +12,7 @@ Valides esilehel kas parimad raamatud või võtmefraasi sisestamise järgselt ot
 
 Kui kasutaja valib nimekirjast raamatu, kuvatakse see akna paremal poolel lisadetailidega:
 ![](https://i.imgur.com/01PfU16.png)
+
 Otsingut on võimalik täpsustada, sisestades alumises vasakpoolses nurgas asuvasse täpsema otsingu kasti lisaandmeid.
 
 Kui kasutaja on sisse loginud, avanevad talle lisavõimalused, muuhulgas raamatute lisamine isiklikesse nimekirjadesse "raamatud, mida ma oman" ja "raamatud, mida ma endale sooviks" ning raamatute jagamine ühendatud sotsiaalmeediakontode, näiteks Facebook'i kaudu.
