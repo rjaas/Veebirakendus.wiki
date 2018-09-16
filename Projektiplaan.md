@@ -16,7 +16,7 @@ Aja mõttes panustab igaüks nii palju kui see projekt nõuab. Teeme koostööd,
 
 Tööd ja kõik jooksvad probleemid proovime jaotada võrdselt. Me ei pane paika kindlad kuupäevad, millal hakkame kokku saama. Jooksvalt hakkame jaotama tulevad tööd, lahendama seda iseseisvalt kodus, vajadusel suhtleme interneti kaudu ja kui on mõned globaalsemad küsimused, mis ei leia lahendust, siis saame kokku ja teeme koostööd.
 
-## **Ajakava (Kokku 162,6p)**
+## **Ajakava (Kokku 159,4p)**
 
 Ajakava planeerimisel otsustasime, et ootused on suured ja täidaksime punktid maksimaalses mahus ehk igaüks teenib individuaalsest 53,1 punkti. Tõenäoliselt töö käigus kõike ei saa realiseerida mis plaanis on, muutub ajakava ja funktsionaalsuse osa, kuid proovime teha endast parimat ja kinni pidada antud kavast.
 
