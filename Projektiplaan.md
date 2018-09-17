@@ -1,3 +1,5 @@
+Projekt: Raamatute otsingukeskkond
+
 ## **Kasutatavad tehnoloogiad**
 
 * Front-end: HTML, CSS, JavaScript
