@@ -10,4 +10,4 @@ Teise etapiga sai testkeskkonda veebirakenduse esileht, millelt saab avada ka si
 
 * Javascriptiga lehel muudatuste tegemine vastusena kasutaja tegevustele - sisselogimis- ja kasutajaloome aknad avanevad ja sulguvad
 
-* Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi.
+* Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi, WCAG standard AAA.
