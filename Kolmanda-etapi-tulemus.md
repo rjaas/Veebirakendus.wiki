@@ -6,7 +6,7 @@ Kolmanda etapiga sai veebirakendusele lisatud töötav otsingufunktsioon, kasuta
 
 * Agregeeritud andmete esitamine (Otsingutulemuste arv lehe nimekirja päises, lähtekoodis /booksearch/views.py, rida60)
 
-* Leheosade hilisem laadimine (teine pilt Meist lehel laetakse vaid siis kui scrollitakse alla. Kui nett maha võtta, siis teist pilti ei laeta.)
+* Leheosade hilisem laadimine (teine pilt lehel 'Meist' laetakse vaid siis, kui kasutaja kerib lehel alla. Kui internetiühendus peale lehe alglaadimist kaob, siis teist pilti ei laeta.)
 
 * Autentimine (Google Account)
 
