@@ -12,6 +12,6 @@ Kolmanda etapiga sai veebirakendusele lisatud töötav otsingufunktsioon, kasuta
 
 * Veebilehel sisu esitamine kaardil (Meist lehel)
 
-* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* Autoriseerimine (Peale sisse logimist näed ainult kasutajatele mõeldud navigation bar'i)
 
 * Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi, WCAG standard AAA.
