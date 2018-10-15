@@ -4,12 +4,14 @@ Kolmanda etapiga sai veebirakendusele lisatud töötav otsingufunktsioon, kasuta
 
 ## **Sooritatud võtted**
 
-* Agregeeritud andmete esitamine (Otsingutulemuste lehe nimekirja päises)
+* Agregeeritud andmete esitamine (Otsingutulemuste arv lehe nimekirja päises, lähtekoodis /booksearch/views.py, rida60)
 
 * Autentimine (Google Account)
 
-* Veebilehel sisu esitamine kaardil (Meist lehel)
+* Veebilehel sisu esitamine kaardil (lehel 'Meist')
 
-* Autoriseerimine (Peale sisse logimist näed ainult kasutajatele mõeldud navigation bar'i)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (peale otsingu sooritamist on võimalik otsingunimekirja elementidele klõpsata, misjärel on paremas ekraaniosas nähtav valitud raamatu detailsem vaade (work in progress); selles staadiumis on peale internetiühenduse katkemist nimekirjas olevate raamatute detailsemate vaadete avamine jätkuvalt võimalik)
+
+* Autoriseerimine (Peale sisse logimist näeb kasutaja ainult kasutajatele mõeldud lehepäist)
 
 * Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi, WCAG standard AAA.
