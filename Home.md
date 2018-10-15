@@ -5,3 +5,5 @@ Projekt: Raamatute otsingukeskkond
 [Prototüüp](https://github.com/Aeryan/Veebirakendus/wiki/Protot%C3%BC%C3%BCp)
 
 [Teise etapi tulemus](https://github.com/Aeryan/Veebirakendus/wiki/Teise-etapi-tulemus)
+
+[Kolmanda etapi tulemus](https://github.com/Aeryan/Veebirakendus/wiki/Kolmanda-etapi-tulemus)
