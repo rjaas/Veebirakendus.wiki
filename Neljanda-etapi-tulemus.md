@@ -4,7 +4,7 @@ Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe kül
 
 ## **Sooritatud võtted**
 
-* interaktiivne ehk rakendusesisene abiinfo (Kui ei täideta kõiki välju sisselogides/registreerudes, palutakse seda teha)
+* interaktiivne ehk rakendusesisene abiinfo (Kui ei täideta kõiki välju sisselogides/registreerudes, palutakse seda teha. Kui otsides raamatuid ei täideta otsinguvälja, palutakse seda teha.)
 
 * CDN failide test (jQuery fallback [IP ja riik Meist lehel] ja fontaweomse fallback [suurendusklaasi ikoon pealehel])
 
