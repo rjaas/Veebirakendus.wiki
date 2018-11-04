@@ -4,4 +4,12 @@ Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe kül
 
 ## **Sooritatud võtted**
 
-* 
+* interaktiivne ehk rakendusesisene abiinfo (Kui ei täideta kõiki välju sisselogides/registreerudes, palutakse seda teha)
+
+* CDN failide test (jQuery fallback [IP ja riik Meist lehel] ja fontaweomse fallback [suurendusklaasi ikoon pealehel])
+
+* AJAX kasutamine (IP ja riik Meist lehel, kood asub failis ipinfo.js)
+
+* Külastajate statistika kogumine (Meist lehel)
+
+* Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi, WCAG standard AAA.
