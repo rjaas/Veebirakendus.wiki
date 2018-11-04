@@ -10,6 +10,8 @@ Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe kül
 
 * AJAX kasutamine (IP ja riik Meist lehel, kood asub failis ipinfo.js)
 
+* Otsingumootoritele optimeerimine
+
 * Külastajate statistika kogumine (Meist lehel)
 
 * Erinevad kehtivused: Html kehtivus, CSS kehtivus, aknasuuruste tugi, heade praktikate järgimine, veebilehitsejate tugi, WCAG standard AAA.
