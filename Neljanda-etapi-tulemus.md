@@ -8,7 +8,7 @@ Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe kül
 
 * CDN failide test (jQuery fallback [saab testida Meist lehel, väljad IP ja riik] ja fontawesome fallback [suurendusklaasi ikoon pealehel])
 
-* AJAX kasutamine (IP ja riik Meist lehel, kood asub failis ipinfo.js)
+* AJAX kasutamine (IP ja riik Meist lehel, kood asub failis static/booksearch/ipinfo.js)
 
 * Otsingumootoritele optimeerimine
 
