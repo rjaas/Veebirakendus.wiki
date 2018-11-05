@@ -1,4 +1,4 @@
-# 
+[Väljaanne](https://github.com/Aeryan/Veebirakendus/releases/tag/v0.4)
 
 ## **Funktsionaalsus**
 
