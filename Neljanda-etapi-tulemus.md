@@ -4,6 +4,10 @@
 
 Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe külastajatelt küsitakse informatsiooni nende endi kohta. Ka on lisatud mitmeid kasutusmugavusega seotud muudatusi: kasutaja loomisel logitakse loodud kasutaja automaatselt sisse, sisse-välja logimisel saadetakse sessioon võimaluse korral viimasele logimiseelsele lehele, viimast otsingut peetakse meeles uue otsingu tegemiseni (otsingulehele naastes kuvatakse külastaja viimase otsingu tulemus). Samuti pole edasistes versioonides repositooriumis andmebaasi parooli ja muid autentimissaladusi.
 
+## **Varem sooritatud võtted**
+
+* SSL kasutamine (Teine etapp)
+
 ## **Sooritatud võtted**
 
 * interaktiivne ehk rakendusesisene abiinfo (Kui ei täideta kõiki välju sisselogides/registreerudes, palutakse seda teha. Kui otsides raamatuid ei täideta otsinguvälja, palutakse seda teha.)
