@@ -1,6 +1,8 @@
+# 
+
 ## **Funktsionaalsus**
 
-Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe külastajatelt küsitakse informatsiooni nende endi kohta.
+Neljanda etapiga said kasutajad endale personaalsed nimekirjad ning avalehe külastajatelt küsitakse informatsiooni nende endi kohta. Samuti pole edasistes versioonides repositooriumis andmebaasi parooli ja muid autentimissaladusi.
 
 ## **Sooritatud võtted**
 
