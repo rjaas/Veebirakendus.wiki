@@ -1,5 +1,5 @@
 ## **Funktsionaalsus**
-Viienda etapiga valmis raamatute lisamise leht. Samuti muutus raamatute kuvamine otsingus ja minu nimekirjades: lisasime raamatu pildi ja nupud lehe paremale poolele.
+Viienda etapiga valmis raamatute lisamise leht. Samuti muutus raamatute kuvamine otsingus ja minu nimekirjades: lisasime raamatu pildi ja paigutasime selle koos nuppudega lehe paremale poolele.
 
 ## **Sooritatud võtted**
 * Faililaadimisevorm (raamatute lisamise lehel saab raamatu informatsiooniga koos ka pildi üles laadida)
