@@ -11,3 +11,5 @@ Projekt: Raamatute otsingukeskkond
 [Neljanda etapi tulemus](https://github.com/Aeryan/Veebirakendus/wiki/Neljanda-etapi-tulemus)
 
 [Viienda etapi tulemus](https://github.com/Aeryan/Veebirakendus/wiki/Viienda-etapi-tulemus)
+
+[Kuuenda etapi tulemus](https://github.com/Aeryan/Veebirakendus/wiki/Kuuenda-etapi-tulemus)
